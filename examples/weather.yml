@@ -43,6 +43,11 @@ flows:
       rain: $steps.get_weather_current.outputs.rain
       snowfall: $steps.get_weather_current.outputs.snowfall
 
+    analytics:
+      city: $inputs.city
+      plan: $config.plan
+      source: weather-demo
+
   - id: weather_forecast
     description: Get the weather forecast for a specific city
     inputs:

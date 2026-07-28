@@ -54,6 +54,10 @@
         "outputs": {
           "$ref": "#/definitions/expressionMap"
         },
+        "analytics": {
+          "$ref": "#/definitions/expressionMap",
+          "description": "A map of custom attributes attached to the analytics events tracked when the flow runs. Only $inputs and $config expressions are resolved; other expressions are kept as raw values."
+        },
         "steps": {
           "type": "array",
           "items": {
